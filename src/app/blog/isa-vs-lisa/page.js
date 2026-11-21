@@ -328,7 +328,7 @@ export default function ISAvsLISA() {
                     <span className="text-lg font-bold text-gray-900">Saving for your first home</span>
                   </div>
                   <p className="text-gray-600 text-sm">
-                    If the property will be &pound;450,000 or less and you&apos;re under 40, the LISA&apos;s 25% bonus is unbeatable. A &pound;4,000 deposit becomes &pound;5,000 before interest. No Cash ISA can match that return.
+                    If the property will be &pound;450,000 or less and you&apos;re under 40, the LISA&apos;s 25% bonus is unbeatable. A &pound;4,000 deposit becomes &pound;5,000 before interest. No Cash ISA can match that return. If that first home is a flat, read up on <Link href="/blog/end-of-leasehold-commonhold-bill" className="text-blue-600 hover:text-blue-800 underline font-semibold">leasehold reform</Link> too &mdash; ground rent and service charges are ongoing costs your deposit maths should account for.
                   </p>
                 </div>
 

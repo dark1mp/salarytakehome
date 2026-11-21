@@ -4,6 +4,16 @@
 
 export const blogPosts = [
   {
+    slug: "end-of-leasehold-commonhold-bill",
+    title: "The End of Leasehold: What the Commonhold Bill Means for Your Flat",
+    description: "The Commonhold and Leasehold Reform Bill was introduced to Parliament on 19 November 2026. It bans new leasehold flats, caps ground rent at £250 and abolishes forfeiture — but existing leases are untouched, and the headline ban is still years away. The dates that actually matter for the 5 million leaseholders in England and Wales.",
+    date: "2026-11-21",
+    readTime: "13 min read",
+    category: "Money Tips",
+    featured: true,
+    priority: 0.8,
+  },
+  {
     slug: "uk-minimum-wage-2027-28",
     title: "UK Minimum Wage 2027/28: \u00a313.21 NLW, Rates & Take-Home Pay",
     description: "Every UK minimum wage rate confirmed for 1 April 2027. The National Living Wage rises 50p to \u00a313.21 and every band goes up 3.9% \u2014 with take-home pay at each age, and the Plan 5 student loan threshold a full-time wage is about to cross.",
@@ -102,6 +112,7 @@ export const blogPosts = [
     title: "Cash ISA vs Lifetime ISA (LISA): Which Is Right for You in 2026/27?",
     description: "Compare Cash ISAs and Lifetime ISAs side by side. See the 25% government bonus, withdrawal penalties, contribution limits, and which account suits your savings goals.",
     date: "2026-03-28",
+    lastModified: "2026-11-21",
     readTime: "10 min read",
     category: "Savings & ISAs",
     featured: true,
@@ -134,6 +145,7 @@ export const blogPosts = [
     title: "First-Time Buyer Mortgage Guide 2026: Deposits, Schemes & Steps",
     description: "Complete first-time buyer mortgage guide for the UK. Learn about deposits, government schemes, stamp duty relief, affordability checks, and how to get your first mortgage.",
     date: "2026-03-27",
+    lastModified: "2026-11-21",
     readTime: "12 min read",
     category: "Money Tips",
     featured: true,

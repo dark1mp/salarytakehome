@@ -382,6 +382,9 @@ export default function FirstTimeBuyerMortgageGuide() {
               <p className="text-gray-700 mb-6 leading-relaxed">
                 Your deposit and monthly mortgage payments are just the beginning. There are several additional costs that catch many first-time buyers off guard. Make sure you budget for these on top of your deposit so you are not left short at the crucial moment.
               </p>
+              <p className="text-gray-700 mb-6 leading-relaxed">
+                If you are buying a flat, add ground rent and service charges to the list &mdash; these are ongoing monthly and annual costs, not one-offs, and the service charge is often the larger of the two. Leasehold is being reformed: ground rent on older leases is set to be capped at &pound;250 a year and new leasehold flats will eventually be banned in favour of commonhold. Our guide to <Link href="/blog/end-of-leasehold-commonhold-bill" className="text-blue-600 hover:text-blue-800 underline font-semibold">the end of leasehold and what it means for your flat</Link> explains what is changing and when &mdash; the short answer is that new-builds will still be leasehold for years, so ask about lease length, ground rent escalation and service charge history before you offer.
+              </p>
 
               <div className="overflow-x-auto">
                 <table className="w-full text-sm">

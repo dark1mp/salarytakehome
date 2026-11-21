@@ -595,7 +595,9 @@ export default function MortgageCalculator() {
                       <p className="text-gray-700">
                         Beyond the deposit and monthly payments, you'll need to budget for stamp duty (unless you're a first-time buyer
                         buying under the threshold), solicitor fees, survey costs, mortgage arrangement fees, buildings insurance, and
-                        potentially ground rent and service charges for leasehold properties.
+                        potentially ground rent and service charges for leasehold properties. Ground rent is due to be capped at £250 a
+                        year under the Commonhold and Leasehold Reform Bill &mdash; see our guide to{" "}
+                        <a href="/blog/end-of-leasehold-commonhold-bill" className="text-blue-600 hover:text-blue-800 underline font-semibold">what leasehold reform changes and when</a>.
                       </p>
                     </div>
                     <div className="pb-6 border-b border-gray-200">
@@ -686,6 +688,10 @@ export default function MortgageCalculator() {
               <a href="/blog/cash-isa-limit-2027" className="p-4 bg-white rounded-xl border border-gray-200 hover:border-blue-300 hover:shadow-md transition-all group">
                 <span className="text-xs font-semibold text-blue-600">Savings</span>
                 <p className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors text-sm mt-1">Cash ISA Limit Changes 2027</p>
+              </a>
+              <a href="/blog/end-of-leasehold-commonhold-bill" className="p-4 bg-white rounded-xl border border-gray-200 hover:border-blue-300 hover:shadow-md transition-all group">
+                <span className="text-xs font-semibold text-blue-600">Money Tips</span>
+                <p className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors text-sm mt-1">The End of Leasehold: What Changes for Your Flat</p>
               </a>
             </div>
           </div>
