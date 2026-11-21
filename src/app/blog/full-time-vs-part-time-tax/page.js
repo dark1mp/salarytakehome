@@ -40,7 +40,7 @@ export default function FullTimeVsPartTimeTax() {
         "headline": "Full-Time vs Part-Time Tax: How Working Hours Affect Your Take-Home Pay in 2026/27",
         "description": "Do part-time workers pay less tax? See exactly how UK income tax, National Insurance, and benefits differ between full-time and part-time workers in 2026/27.",
         "datePublished": "2026-03-28T00:00:00.000Z",
-        "dateModified": "2026-11-19T00:00:00.000Z",
+        "dateModified": "2026-11-21T00:00:00.000Z",
         "author": {
           "@type": "Organization",
           "name": "SalaryTakeHome"
@@ -284,7 +284,7 @@ export default function FullTimeVsPartTimeTax() {
                 Every UK worker gets the same &pound;12,570 personal allowance, regardless of whether they work 40 hours a week or 10. This is the single biggest reason why part-time workers often have a lower effective tax rate.
               </p>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                If you earn less than &pound;12,570 per year, you pay <strong>zero income tax</strong>. At the 2026/27 National Living Wage of &pound;12.21/hour, you could work up to approximately <strong>19.8 hours per week</strong> before paying any income tax at all.
+                If you earn less than &pound;12,570 per year, you pay <strong>zero income tax</strong>. At the 2026/27 National Living Wage of &pound;12.71/hour, you could work up to approximately <strong>19 hours per week</strong> before paying any income tax at all.
               </p>
               <div className="grid lg:grid-cols-2 gap-4">
                 <div className="bg-white rounded-xl p-5 border border-gray-100 shadow-sm">

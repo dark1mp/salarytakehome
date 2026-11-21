@@ -39,7 +39,7 @@ export default function UKMinimumWage202627() {
               "headline": "UK Minimum Wage 2026/27: £12.71 NLW, Rates & Take-Home Pay",
               "description": "Complete guide to UK minimum wage and National Living Wage rates from 1 April 2026. See the new £12.71 NLW, rates by age, and take-home pay after tax.",
               "datePublished": "2026-04-06T00:00:00.000Z",
-              "dateModified": "2026-04-08T00:00:00.000Z",
+              "dateModified": "2026-11-21T00:00:00.000Z",
               "author": { "@type": "Organization", "name": "SalaryTakeHome", "url": "https://www.salarytakehome.co.uk" },
               "publisher": { "@type": "Organization", "name": "SalaryTakeHome", "url": "https://www.salarytakehome.co.uk" },
               "mainEntityOfPage": "https://www.salarytakehome.co.uk/blog/uk-minimum-wage-2026-27",
@@ -96,7 +96,7 @@ export default function UKMinimumWage202627() {
               </time>
               <span className="text-gray-500 text-sm">9 min read</span>
             </div>
-            <p className="text-sm text-green-700 bg-green-50 border border-green-200 rounded-full px-3 py-1 inline-block mb-4">Last updated: April 2026 &middot; Reflects 2026/27 tax year</p>
+            <p className="text-sm text-green-700 bg-green-50 border border-green-200 rounded-full px-3 py-1 inline-block mb-4">Last updated: November 2026 &middot; Reflects 2026/27 tax year</p>
             <AdUnit slot="1586479879" hideOnMobile />
             <h1 className="text-4xl font-bold text-gray-900 mb-4 leading-tight">
               UK Minimum Wage 2026/27: £12.71 NLW, Rates &amp; Take-Home Pay
@@ -104,6 +104,13 @@ export default function UKMinimumWage202627() {
             <p className="text-xl text-gray-600 leading-relaxed">
               Every new hourly rate that came into force on 1 April 2026, with take-home pay at each age band and your rights if you're being underpaid.
             </p>
+            <div className="mt-6 bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-5">
+              <p className="text-blue-900 font-semibold mb-1">The April 2027 rates are now confirmed</p>
+              <p className="text-blue-800 text-sm leading-relaxed">
+                The rates below are the ones in force until 5 April 2027. On 28 October 2026 the Government confirmed that the National Living Wage rises to &pound;13.21 from 1 April 2027, with every band up 3.9% &mdash; see our{" "}
+                <Link href="/blog/uk-minimum-wage-2027-28" className="underline font-semibold hover:text-blue-950">UK Minimum Wage 2027/28 guide</Link>.
+              </p>
+            </div>
           </div>
 
           {/* Content */}
@@ -406,7 +413,7 @@ export default function UKMinimumWage202627() {
             { href: "/blog/uk-minimum-wage-2025-26", title: "UK Minimum Wage 2025/26", category: "Salary Guide", description: "Last year's rates for comparison." },
             { href: "/blog/uk-tax-changes-2026-27", title: "UK Tax Changes 2026/27", category: "Tax Updates", description: "Every tax change taking effect this year." },
             { href: "/blog/supermarket-pay-rises-2026", title: "Supermarket Pay Rises 2026", category: "Salary Guide", description: "Compare Tesco, Aldi, Lidl, M&S, Sainsbury's and Morrisons." },
-            { href: "/blog/30k-salary-take-home", title: "£30k Salary Take-Home Pay", category: "Salary Guide", description: "Full breakdown of a £30,000 salary." },
+            { href: "/blog/uk-minimum-wage-2027-28", title: "UK Minimum Wage 2027/28", category: "Salary Guide", description: "The £13.21 NLW and every rate from April 2027." },
           ]} />
         </article>
       </div>

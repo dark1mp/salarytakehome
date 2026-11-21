@@ -146,7 +146,7 @@ export default function TaxCalculator() {
                         <h3 className="font-bold text-gray-900 text-xl">Income Tax</h3>
                       </div>
                       <p className="text-gray-700 text-sm leading-relaxed mb-4">
-                        UK income tax is charged on earnings above your Personal Allowance (£12,570 for 2026/27, frozen until April 2031). Tax rates range from 20% (basic rate) to 45% (additional rate). Scottish taxpayers have different rates and bands.
+                        UK income tax is charged on earnings above your Personal Allowance (£12,570 for 2026/27, frozen until April 2031). Tax rates range from 20% (basic rate) to 45% (additional rate). Scottish taxpayers have different rates and bands. How much of that allowance your employer actually applies is set by your tax code &mdash; our <a href="/blog/understanding-uk-tax-code" className="text-blue-600 hover:text-blue-800 underline font-semibold">guide to UK tax codes</a> explains what the numbers and letters mean, and how to spot one that is wrong.
                       </p>
                       <div className="space-y-2">
                         <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide">Learn More</p>

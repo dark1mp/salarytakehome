@@ -151,7 +151,7 @@ export default function HourlyWage() {
               </p>
               <p className="text-sm text-gray-400 mt-3 flex items-center gap-1.5">
                 <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
-                Last updated: April 2026 · Reflects 2026/27 tax year
+                Last updated: November 2026 · Reflects 2026/27 tax year
               </p>
             </div>
 
@@ -280,7 +280,7 @@ export default function HourlyWage() {
                 </div>
 
                 <p className="text-gray-700 text-base leading-relaxed mb-6">
-                  As of January 2026 in the United Kingdom, the National Minimum Wage (NMW) and National Living Wage (NLW) rates that employers must pay (set by the UK government and usually updated every April) are as follows:
+                  In the United Kingdom, the National Minimum Wage (NMW) and National Living Wage (NLW) rates that employers must pay (set by the UK government and usually updated every April) are as follows:
                 </p>
 
                 <h4 className="font-bold text-gray-900 text-lg mb-4">Current statutory minimum hourly rates (effective from 1 April 2026):</h4>
@@ -327,6 +327,7 @@ export default function HourlyWage() {
                 <ul className="list-disc list-outside ml-6 space-y-2 mb-6 text-gray-700 text-base leading-relaxed">
                   <li className="pl-2">If you're 21 or older, the legal minimum hourly wage you must be paid is £12.71.</li>
                   <li className="pl-2">For younger workers and apprentices, the rates are lower to reflect different labour market considerations.</li>
+                  <li className="pl-2">From 1 April 2027 every band rises by 3.9% and the National Living Wage becomes £13.21 — see our <a href="/blog/uk-minimum-wage-2027-28" className="text-blue-600 hover:text-blue-800 underline font-semibold">UK Minimum Wage 2027/28 guide</a> for the full table and what it is worth after tax.</li>
                 </ul>
 
                 <h4 className="font-bold text-gray-900 text-lg mb-4">Note</h4>
@@ -402,41 +403,41 @@ export default function HourlyWage() {
                     </thead>
                     <tbody>
                       <tr className="border-b border-gray-100 hover:bg-gray-50">
-                        <td className="py-3 px-4 text-gray-700 text-base">£12.21</td>
-                        <td className="py-3 px-4 text-gray-700 text-base">£23,810</td>
+                        <td className="py-3 px-4 text-gray-700 text-base">£12.71</td>
+                        <td className="py-3 px-4 text-gray-700 text-base">£24,785</td>
                         <td className="py-3 px-4 text-green-600 font-semibold text-base">Basic (20%)</td>
-                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£10.93</td>
+                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£10.96</td>
                       </tr>
                       <tr className="border-b border-gray-100 hover:bg-gray-50">
                         <td className="py-3 px-4 text-gray-700 text-base">£15.00</td>
                         <td className="py-3 px-4 text-gray-700 text-base">£29,250</td>
                         <td className="py-3 px-4 text-green-600 font-semibold text-base">Basic (20%)</td>
-                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£12.65</td>
+                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£12.60</td>
                       </tr>
                       <tr className="border-b border-gray-100 hover:bg-gray-50">
                         <td className="py-3 px-4 text-gray-700 text-base">£20.00</td>
                         <td className="py-3 px-4 text-gray-700 text-base">£39,000</td>
                         <td className="py-3 px-4 text-green-600 font-semibold text-base">Basic (20%)</td>
-                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£15.44</td>
+                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£16.20</td>
                       </tr>
                       <tr className="border-b border-gray-100 hover:bg-gray-50">
                         <td className="py-3 px-4 text-gray-700 text-base">£26.00</td>
                         <td className="py-3 px-4 text-gray-700 text-base">£50,700</td>
                         <td className="py-3 px-4 text-amber-600 font-semibold text-base">Higher (40%)</td>
-                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£18.49</td>
+                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£20.49</td>
                       </tr>
                       <tr className="border-b border-gray-100 hover:bg-gray-50">
                         <td className="py-3 px-4 text-gray-700 text-base">£35.00</td>
                         <td className="py-3 px-4 text-gray-700 text-base">£68,250</td>
                         <td className="py-3 px-4 text-orange-600 font-semibold text-base">Higher (40%)</td>
-                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£22.82</td>
+                        <td className="py-3 px-4 text-gray-900 font-semibold text-base">~£25.71</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
 
                 <p className="text-gray-700 text-sm leading-relaxed">
-                  Take-home rates assume standard 1257L tax code, no pension, no student loan. For a detailed breakdown, read our <a href="/blog/uk-minimum-wage-2025-26" className="text-blue-600 hover:text-blue-800 underline font-semibold">guide to UK minimum wage rates</a> or use the <a href="/take-home-pay-calculator" className="text-blue-600 hover:text-blue-800 underline font-semibold">take-home pay calculator</a> for your exact figures.
+                  Take-home per hour is annual take-home pay divided by 1,950 hours (37.5 hours × 52 weeks), on 2026/27 rUK rates with a standard 1257L tax code, no pension and no student loan. Only the slice above £50,270 is taxed at 40%, which is why £26/hour still keeps most of the basic-rate profile. Scottish rates differ. For a detailed breakdown, read our <a href="/blog/uk-minimum-wage-2026-27" className="text-blue-600 hover:text-blue-800 underline font-semibold">guide to UK minimum wage rates</a> or use the <a href="/take-home-pay-calculator" className="text-blue-600 hover:text-blue-800 underline font-semibold">take-home pay calculator</a> for your exact figures.
                 </p>
               </div>
             </div>
@@ -461,14 +462,14 @@ export default function HourlyWage() {
 
                 <ul className="list-disc list-outside ml-6 space-y-2 mb-6 text-gray-700 text-base leading-relaxed">
                   <li className="pl-2"><strong>Unpaid overtime reduces your true rate</strong> — working 45 hours on a 37.5-hour contract at £30,000 means your real hourly rate is £12.82, not £15.38</li>
-                  <li className="pl-2"><strong>It could push you below minimum wage</strong> — if unpaid overtime drops your effective rate below £12.21/hour, your employer may be breaking the law</li>
+                  <li className="pl-2"><strong>It could push you below minimum wage</strong> — if unpaid overtime drops your effective rate below £12.71/hour, your employer may be breaking the law</li>
                   <li className="pl-2"><strong>Overtime at flat rate is taxed the same</strong> — extra hours at your normal rate are added to your annual salary and taxed accordingly</li>
                   <li className="pl-2"><strong>Time-and-a-half isn&apos;t always better</strong> — if overtime pushes you into the higher tax band (above £50,270), you keep only 58p per extra £1 earned</li>
                 </ul>
 
                 <div className="bg-orange-50 rounded-xl p-4 border border-orange-200">
                   <p className="text-gray-700 text-sm leading-relaxed">
-                    <strong>Tip:</strong> Calculate your true hourly rate by dividing your actual annual pay by total hours worked (including unpaid overtime). Compare this to the <a href="https://www.gov.uk/national-minimum-wage-rates" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 underline font-semibold">current minimum wage rates</a> to check you&apos;re being paid fairly. Read more in our <a href="/blog/uk-minimum-wage-2025-26" className="text-blue-600 hover:text-blue-800 underline font-semibold">UK minimum wage guide</a>.
+                    <strong>Tip:</strong> Calculate your true hourly rate by dividing your actual annual pay by total hours worked (including unpaid overtime). Compare this to the <a href="https://www.gov.uk/national-minimum-wage-rates" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 underline font-semibold">current minimum wage rates</a> to check you&apos;re being paid fairly. Read more in our <a href="/blog/uk-minimum-wage-2026-27" className="text-blue-600 hover:text-blue-800 underline font-semibold">UK minimum wage guide</a>.
                   </p>
                 </div>
               </div>
@@ -542,9 +543,9 @@ export default function HourlyWage() {
                 <span className="text-xs font-semibold text-blue-600">Money Tips</span>
                 <p className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors text-sm mt-1">How to Maximise Your Take Home Pay</p>
               </a>
-              <a href="/blog/uk-minimum-wage-2025-26" className="p-4 bg-white rounded-xl border border-gray-200 hover:border-blue-300 hover:shadow-md transition-all group">
+              <a href="/blog/uk-minimum-wage-2026-27" className="p-4 bg-white rounded-xl border border-gray-200 hover:border-blue-300 hover:shadow-md transition-all group">
                 <span className="text-xs font-semibold text-blue-600">Salary Guide</span>
-                <p className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors text-sm mt-1">UK Minimum Wage 2025/26: Rates & Take-Home Pay</p>
+                <p className="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors text-sm mt-1">UK Minimum Wage 2026/27: Rates & Take-Home Pay</p>
               </a>
             </div>
           </div>

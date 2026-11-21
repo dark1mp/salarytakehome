@@ -41,7 +41,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/hourly-wage`,
-      lastModified: new Date('2026-04-09'),
+      lastModified: new Date('2026-11-21'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },

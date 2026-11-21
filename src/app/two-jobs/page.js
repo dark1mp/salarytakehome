@@ -618,7 +618,7 @@ export default function TwoJobs() {
                   <h2 className="font-bold text-gray-900 text-2xl">How Tax Codes Work With Two Jobs</h2>
                 </div>
 
-                <p className="text-gray-700 mb-4">Your tax code tells each employer how much tax-free pay to give you. With two jobs, HMRC assigns different codes to ensure your personal allowance is only used once.</p>
+                <p className="text-gray-700 mb-4">Your tax code tells each employer how much tax-free pay to give you. With two jobs, HMRC assigns different codes to ensure your personal allowance is only used once. If you are not sure what your codes mean, read our <a href="/blog/understanding-uk-tax-code" className="text-blue-600 hover:text-blue-800 underline font-semibold">guide to UK tax codes</a>.</p>
 
                 <div className="overflow-x-auto mb-4">
                   <table className="w-full border-collapse bg-white rounded-xl overflow-hidden shadow-sm">

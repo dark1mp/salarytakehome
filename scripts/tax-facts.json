@@ -140,8 +140,8 @@
       "id": "national-living-wage",
       "label": "National Living Wage (21+)",
       "current": "£12.71/hr",
-      "note": "£11.44 in 2024/25, £12.21 in 2025/26, £12.71 from 1 Apr 2026.",
-      "stale": ["(?:£|&pound;)1[012]\\.(?:21|44|42|18)\\s*(?:per hour|/hr|an hour)"]
+      "note": "£11.44 in 2024/25, £12.21 in 2025/26, £12.71 from 1 Apr 2026. Rises to £13.21 from 1 Apr 2027 (announced 28 Oct 2026) — make this the current value at the April 2027 refresh, not before.",
+      "stale": ["(?:£|&pound;)1[012]\\.(?:21|44|42|18)\\s*(?:per hour|/hour|/hr|an hour)"]
     },
     {
       "id": "ssp-weekly-rate",

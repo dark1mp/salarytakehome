@@ -44,7 +44,7 @@ export default function AutumnBudget2026() {
               "headline": "Autumn Budget 2026: What It Means for Your Take-Home Pay",
               "description": "A plain-English guide to the Autumn Budget delivered on 28 October 2026 and what it changes for PAYE employees from April 2027.",
               "datePublished": "2026-11-19T00:00:00.000Z",
-              "dateModified": "2026-11-19T00:00:00.000Z",
+              "dateModified": "2026-11-21T00:00:00.000Z",
               "author": { "@type": "Organization", "name": "SalaryTakeHome", "url": "https://www.salarytakehome.co.uk" },
               "publisher": { "@type": "Organization", "name": "SalaryTakeHome", "url": "https://www.salarytakehome.co.uk" },
               "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.salarytakehome.co.uk/blog/autumn-budget-2026-what-it-means-for-your-pay" },
@@ -314,7 +314,7 @@ export default function AutumnBudget2026() {
               </p>
               <div className="p-4 bg-amber-50 rounded-xl border border-amber-200">
                 <p className="text-sm text-amber-900">
-                  <strong>Watch your tax code in April 2027.</strong> As benefits move onto the payroll, the adjustments that used to sit in your code should come out of it. If both happen you would be taxed twice on the same benefit. Our <Link href="/tax-code" className="text-blue-600 hover:text-blue-800 underline font-semibold">tax code checker</Link> will decode what yours actually means.
+                  <strong>Watch your tax code in April 2027.</strong> As benefits move onto the payroll, the adjustments that used to sit in your code should come out of it. If both happen you would be taxed twice on the same benefit. Our <Link href="/tax-code" className="text-blue-600 hover:text-blue-800 underline font-semibold">tax code checker</Link> will decode what yours actually means, and our <Link href="/blog/understanding-uk-tax-code" className="text-blue-600 hover:text-blue-800 underline font-semibold">guide to UK tax codes</Link> explains the letters behind it.
                 </p>
               </div>
               <p className="text-gray-700 mt-4">
@@ -348,6 +348,16 @@ export default function AutumnBudget2026() {
               </ul>
               <p className="text-gray-700">
                 Plan 4, Plan 5 and postgraduate thresholds had not been confirmed when this guide was published; our calculators carry the current figures forward until they are. The repayment rate is unchanged at 9% above the threshold for Plans 1, 2, 4 and 5, and 6% for postgraduate loans. More detail in our <Link href="/blog/student-loan-repayment-guide" className="text-blue-600 hover:text-blue-800 underline font-semibold">student loan repayment guide</Link>.
+              </p>
+            </div>
+
+            <div className="glass-light rounded-2xl p-8 mb-8">
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Minimum Wage: Confirmed the Same Day</h2>
+              <p className="text-gray-700 mb-4">
+                Easy to miss in the Budget coverage: on 28 October 2026 the Government also confirmed the minimum wage rates for April 2027, accepting the Low Pay Commission&apos;s recommendations in full. The National Living Wage for workers aged 21 and over rises 50p to <strong>&pound;13.21 an hour</strong>, and every other band &mdash; 18&ndash;20s, 16&ndash;17s, apprentices and the Accommodation Offset &mdash; rises by the same 3.9%.
+              </p>
+              <p className="text-gray-700">
+                For a full-time worker that is about &pound;975 more a year gross, of which roughly &pound;702 survives tax and National Insurance. Our <Link href="/blog/uk-minimum-wage-2027-28" className="text-blue-600 hover:text-blue-800 underline font-semibold">UK Minimum Wage 2027/28 guide</Link> has the complete rate table, take-home pay at each age band, and the Plan 5 student loan threshold that a full-time minimum wage salary is about to cross for the first time.
               </p>
             </div>
 

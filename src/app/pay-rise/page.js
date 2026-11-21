@@ -1328,7 +1328,7 @@ export default function PayRiseCalculator() {
                   <div className="pb-5 border-b border-gray-200">
                     <h4 className="font-bold text-gray-900 text-base mb-2">When will I see my pay rise in my payslip?</h4>
                     <p className="text-gray-700 text-sm leading-relaxed">
-                      This depends on your employer&apos;s payroll schedule. Most employers process pay rises from the start of the next pay period after it&apos;s approved. Your tax code usually adjusts automatically through PAYE.
+                      This depends on your employer&apos;s payroll schedule. Most employers process pay rises from the start of the next pay period after it&apos;s approved. Your tax code usually adjusts automatically through PAYE &mdash; see our <a href="/blog/understanding-uk-tax-code" className="text-blue-600 hover:text-blue-800 underline font-semibold">guide to UK tax codes</a> if yours looks wrong after a rise.
                     </p>
                   </div>
                   <div>
