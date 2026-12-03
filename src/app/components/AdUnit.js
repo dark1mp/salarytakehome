@@ -1,7 +1,11 @@
 "use client";
 import { useEffect, useRef, useState } from 'react';
 
-export default function AdUnit({ className = "", slot = "7756198179", hideOnMobile = false, showScrollHint = false, layout, format }) {
+// `label` renders a small caption above the ad once it fills (e.g. "Advertisement",
+// "Sponsored") and suppresses the scroll hint, which only makes sense on calculator
+// pages where results sit below the ad. Required on in-feed units, where an unlabelled
+// native ad sitting in a list of clickable cards is an AdSense policy problem.
+export default function AdUnit({ className = "", slot = "7756198179", hideOnMobile = false, showScrollHint = false, label, layout, format }) {
   const adRef = useRef(null);
   const containerRef = useRef(null);
   const pushed = useRef(false);
@@ -56,9 +60,11 @@ export default function AdUnit({ className = "", slot = "7756198179", hideOnMobi
       className={`overflow-hidden transition-all duration-300 ${adFilled ? 'my-4' : 'my-0'} ${hideOnMobile ? 'hidden md:block' : ''} ${className}`}
       style={{ maxHeight: adFilled ? '1000px' : '0' }}
     >
-      {adFilled && (
+      {adFilled && (label ? (
+        <p className="text-center text-[10px] uppercase tracking-[0.16em] font-semibold text-gray-400 mb-1">{label}</p>
+      ) : (
         <p className={`${showScrollHint ? '' : 'lg:hidden'} text-center text-sm lg:text-[20px] text-gray-900 mb-2`}>↓ Scroll down to see results ↓</p>
-      )}
+      ))}
       <ins className="adsbygoogle"
         ref={adRef}
         style={{ display: 'block', textAlign: layout === 'in-article' ? 'center' : undefined }}
