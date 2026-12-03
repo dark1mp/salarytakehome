@@ -339,7 +339,7 @@ export default function TaxCalculator() {
                     <h2 className="font-bold text-gray-900 text-2xl">Disclaimer</h2>
                   </div>
                   <p className="text-gray-700 text-base leading-relaxed">
-                    This calculator provides an estimated tax breakdown based on standard assumptions and is intended for general information purposes only. Results may vary depending on individual circumstances and tax codes, and should not be relied upon as financial advice. For accurate and official information, please refer to your tax code or contact HMRC directly.
+                    This calculator covers employment income &mdash; income tax, National Insurance, pension and student loan. It does not handle dividend income, which is taxed at its own rates and sits on top of your salary; for that use the <a href="/dividend-tax" className="text-blue-600 hover:underline font-medium">dividend tax calculator</a>. It provides an estimated tax breakdown based on standard assumptions and is intended for general information purposes only. Results may vary depending on individual circumstances and tax codes, and should not be relied upon as financial advice. For accurate and official information, please refer to your tax code or contact HMRC directly.
                   </p>
                 </div>
               </div>

@@ -269,7 +269,11 @@ export default function ProRataSalaryExplained() {
           <div className="bg-white/90 rounded-2xl p-8 mb-8 border border-gray-100 shadow-sm">
             <h2 className="text-2xl font-bold text-gray-900 mb-4">Pro-Rata Holiday Entitlement</h2>
             <p className="text-gray-700 mb-4 leading-relaxed">
-              Full-time workers in the UK are entitled to a minimum of 28 days of paid holiday per year (including bank holidays). Part-time workers receive a proportional share based on the days or hours they work.
+              Full-time workers in the UK are entitled to a minimum of 28 days of paid holiday per year (including bank holidays). Part-time workers receive a proportional share based on the days or hours they work.{" "}
+              Statutory pay does not always work the same way: <Link href="/sick-pay" className="text-blue-600 hover:text-blue-800 underline font-semibold">Statutory Sick Pay</Link>{" "}
+              is a flat weekly rate rather than a pro-rata share, while{" "}
+              <Link href="/maternity-sick-pay" className="text-blue-600 hover:text-blue-800 underline font-semibold">Statutory Maternity Pay</Link>{" "}
+              is earnings-related for the first six weeks, so part-time hours affect the two differently.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">

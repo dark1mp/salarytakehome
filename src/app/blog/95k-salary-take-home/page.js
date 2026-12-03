@@ -243,7 +243,10 @@ export default function Salary95k() {
           <div className="bg-white/90 rounded-2xl p-8 mb-8 border border-gray-100 shadow-sm">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">£95k with Student Loan</h2>
             <p className="text-gray-700 mb-4 leading-relaxed">
-              If you have a student loan, your take-home pay will be lower. Here&apos;s how much you&apos;d repay on each plan:
+              If you have a student loan, your take-home pay will be lower. Here&apos;s how much you&apos;d repay on each plan:{" "}
+              At this salary the repayments are large enough that most borrowers clear the balance well before write-off, which is the point at which overpaying starts to save real money &mdash; the{" "}
+              <Link href="/student-loan-repayment" className="text-blue-600 hover:text-blue-800 underline font-semibold">student loan repayment calculator</Link>{" "}
+              will tell you which side of that line you are on.
             </p>
 
             <div className="grid lg:grid-cols-2 gap-4">
@@ -284,6 +287,8 @@ export default function Salary95k() {
             </p>
             <ul className="space-y-2 text-gray-700 mb-4">
               <li>• <strong>In the top 2% of UK earners</strong></li>
+              <li>• About £48.72 for every hour of working time &mdash; see the{" "}
+                <Link href="/salary-per-second" className="text-blue-600 hover:text-blue-800 underline font-semibold">salary per second calculator</Link></li>
               <li>• Over three times the UK median salary</li>
               <li>• An effective tax rate of 30.9%</li>
             </ul>

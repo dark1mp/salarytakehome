@@ -705,7 +705,7 @@ export default function TaxCodeChecker() {
                     </li>
                     <li className="flex items-start gap-2">
                       <XCircle className="w-4 h-4 text-red-500 mt-0.5 flex-shrink-0" />
-                      <span><strong>BR on your only job</strong> — if this is your only employment, you should have a numeric code, not BR</span>
+                      <span><strong>BR on your only job</strong> — if this is your only employment, you should have a numeric code, not BR. If you <em>do</em> have a second job, BR is usually correct — see what you&apos;ll actually take home with the <a href="/two-jobs" className="text-blue-600 hover:underline">two jobs calculator</a></span>
                     </li>
                   </ul>
                   <p className="text-gray-600 text-sm mt-4">

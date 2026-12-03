@@ -1271,7 +1271,7 @@ export default function PayRiseCalculator() {
                     </table>
                   </div>
                   <p className="text-gray-600 text-sm mb-3">
-                    <strong>Total deduction example:</strong> A higher-rate taxpayer with Plan 2 loan pays 40% tax + 2% NI + 9% student loan = <span className="text-red-600 font-bold">51%</span> on their pay rise above £50,270.
+                    <strong>Total deduction example:</strong> A higher-rate taxpayer with Plan 2 loan pays 40% tax + 2% NI + 9% student loan = <span className="text-red-600 font-bold">51%</span> on their pay rise above £50,270. A bigger deduction does not always mean a bigger cost — the <a href="/student-loan-repayment" className="text-purple-600 hover:underline font-medium">student loan repayment calculator</a> shows whether you will clear the loan or have it written off, and if the extra pay is better aimed at real debt, the <a href="/debts" className="text-purple-600 hover:underline font-medium">debt repayment calculator</a> will compare the options.
                   </p>
                   <div className="space-y-2">
                     <a href="/blog/student-loan-repayment-guide" className="inline-flex items-center gap-1 text-sm text-purple-600 hover:text-purple-700 font-medium">
