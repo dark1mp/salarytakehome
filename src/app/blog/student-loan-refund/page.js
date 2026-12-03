@@ -152,7 +152,7 @@ export default function StudentLoanRefund() {
 
             <h3 className="text-xl font-bold text-gray-900 mb-4 mt-6">3. You're on the Wrong Repayment Plan</h3>
             <p className="text-gray-700 mb-4 leading-relaxed">
-              This is less common but still affects thousands of people. If your employer has you registered on the wrong loan plan, you could be repaying at the wrong rate or wrong threshold. The <Link href="/blog/plan-1-vs-plan-2-student-loan" className="text-blue-600 hover:text-blue-800 underline font-semibold">differences between Plan 1 and Plan 2</Link> are significant.
+              This is less common but still affects thousands of people. If your employer has you registered on the wrong loan plan, you could be repaying at the wrong rate or wrong threshold. The <Link href="/blog/plan-1-vs-plan-2-student-loan" className="text-blue-600 hover:text-blue-800 underline font-semibold">differences between Plan 1 and Plan 2</Link> are significant — different thresholds, and different <Link href="/blog/student-loan-interest-rates" className="text-blue-600 hover:text-blue-800 underline font-semibold">interest rates</Link>. Check what you should be paying with the <Link href="/student-loan-repayment" className="text-blue-600 hover:text-blue-800 underline font-semibold">repayment calculator</Link>.
             </p>
             <p className="text-gray-700 mb-4 leading-relaxed">
               For example, if you started uni in 2015 and should be on Plan 2, but your employer mistakenly has you on Plan 1, you'll be repaying at a lower threshold than you should be. That means you're paying when you shouldn't.

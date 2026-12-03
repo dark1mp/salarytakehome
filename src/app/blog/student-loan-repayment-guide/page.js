@@ -57,7 +57,7 @@ export default function StudentLoanGuide() {
           <div className="glass-light rounded-2xl p-8 mb-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">📚 Quick Overview</h2>
             <p className="text-lg text-gray-700 mb-4">
-              Student loans in the UK work differently from other debts. You only repay when you earn above a certain threshold, and the debt is written off after a set period. Not sure which plan you&apos;re on? See our <Link href="/blog/plan-1-vs-plan-2-student-loan" className="text-blue-600 hover:text-blue-800 underline font-semibold">Plan 1 vs Plan 2 comparison</Link>.
+              Student loans in the UK work differently from other debts. You only repay when you earn above a certain threshold, and the debt is written off after a set period. Not sure which plan you&apos;re on? See our <Link href="/blog/plan-1-vs-plan-2-student-loan" className="text-blue-600 hover:text-blue-800 underline font-semibold">Plan 1 vs Plan 2 comparison</Link>. To see what your own balance does over time, use the <Link href="/student-loan-repayment" className="text-blue-600 hover:text-blue-800 underline font-semibold">student loan repayment calculator</Link>.
             </p>
             <div className="grid md:grid-cols-3 gap-4">
               <div className="bg-blue-50 rounded-xl p-4 border border-blue-200">

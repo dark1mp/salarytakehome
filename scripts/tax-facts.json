@@ -32,7 +32,8 @@
     "takehome": "src/app/take-home-pay-calculator/TaxCalculatorClient.js",
     "payrise": "src/app/pay-rise/page.js",
     "twojobs": "src/app/two-jobs/page.js",
-    "dividend": "src/app/dividend-tax/DividendTaxClient.js"
+    "dividend": "src/app/dividend-tax/DividendTaxClient.js",
+    "studentloan": "src/app/student-loan-repayment/StudentLoanClient.js"
   },
 
   "facts": [
@@ -156,6 +157,35 @@
       "current": "£194.32",
       "note": "£184.03 in 2024/25, £187.18 in 2025/26, £194.32 in 2026/27.",
       "stale": ["(?:£|&pound;)18[47]\\.(?:03|18)\\s*(?:per week|a week|/week)"]
+    },
+    {
+      "id": "plan1-interest-rate",
+      "label": "Plan 1 / 4 / 5 student loan interest rate",
+      "current": "4.1%",
+      "note": "Interest year 1 Sep 2026 - 31 Aug 2027. Lower of RPI or BoE base + 1% (Plan 5: RPI only). Was 3.2% in 2025/26. GOV.UK per-plan guides are stale; what-you-pay is current.",
+      "verify": [
+        { "source": "studentloan", "const": "PLANS", "path": ["plan1", "interest", "rate"], "expect": 0.041 },
+        { "source": "studentloan", "const": "PLANS", "path": ["plan4", "interest", "rate"], "expect": 0.041 },
+        { "source": "studentloan", "const": "PLANS", "path": ["plan5", "interest", "rate"], "expect": 0.041 }
+      ],
+      "stale": ["(?:RPI|base rate|Bank Rate)[^<]{0,60}3\\.2%", "3\\.2%[^<]{0,40}(?:RPI|base rate|Bank Rate)"]
+    },
+    {
+      "id": "plan2-interest-cap",
+      "label": "Plan 2 interest cap and upper income threshold",
+      "current": "capped at 6%, upper threshold £52,885",
+      "note": "Plan 2 scales RPI to RPI+3% between £29,385 and £52,885, then capped. Cap applied at 6% for 1 Sep 2026 - 31 Aug 2027. Uncapped top rate would be 7.1%.",
+      "verify": [
+        { "source": "studentloan", "const": "PLANS", "path": ["plan2", "interest", "cap"], "expect": 0.06 },
+        { "source": "studentloan", "const": "PLANS", "path": ["plan2", "interest", "higherThreshold"], "expect": 52885 }
+      ],
+      "stale": ["(?:RPI|interest)[^<]{0,60}(?:max(?:imum)?\\s*)?6\\.2%"]
+    },
+    {
+      "id": "postgrad-interest-rate",
+      "label": "Postgraduate loan interest rate",
+      "current": "6%",
+      "note": "RPI+3% (7.1%) capped at 6% for 1 Sep 2026 - 31 Aug 2027. Highest rate of any plan. Was 6.2% in 2025/26."
     }
   ],
 

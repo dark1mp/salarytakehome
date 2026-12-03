@@ -16,6 +16,7 @@ export default function Footer() {
               <li><Link href="/two-jobs" className="hover:text-white transition-colors">Two Jobs</Link></li>
               <li><Link href="/pro-rata-furlough" className="hover:text-white transition-colors">Pro-Rata</Link></li>
               <li><Link href="/dividend-tax" className="hover:text-white transition-colors">Dividend Tax</Link></li>
+              <li><Link href="/student-loan-repayment" className="hover:text-white transition-colors">Student Loan Repayment</Link></li>
             </ul>
           </div>
 

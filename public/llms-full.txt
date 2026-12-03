@@ -98,6 +98,26 @@ Supports tax years 2021/22 through 2027/28. Scottish taxpayers pay the same UK-w
 
 ---
 
+### Student Loan Repayment Calculator
+URL: https://www.salarytakehome.co.uk/student-loan-repayment
+
+Projects a UK student loan forward month by month until it clears or is written off. Enter your plan, salary, current balance, expected annual pay rise and any voluntary overpayment. Returns:
+- Monthly and annual repayment: 9% of income above the plan threshold (6% for Postgraduate Loans)
+- The interest rate charged, including Plan 2's income-scaled rate
+- Whether the balance clears before write-off, or how much is written off
+- Total repaid and total interest over the life of the loan
+- A year-by-year projection table
+
+Repayment thresholds (2026/27): Plan 1 £26,900, Plan 2 £29,385, Plan 4 £33,795, Plan 5 £25,000, Postgraduate £21,000. Plan 1 rises to £28,005 for 2027/28; Plan 2 is frozen at £29,385 until April 2030.
+
+Interest rates (1 September 2026 to 31 August 2027): Plan 1 4.1% (lower of RPI or Bank of England base rate + 1%), Plan 2 4.1% rising pro-rata to a capped 6% between £29,385 and £52,885, Plan 4 4.1%, Plan 5 4.1% (RPI only), Postgraduate 6% (RPI + 3%, capped).
+
+Write-off: Plan 1 after 25 years (or age 65 if the first loan was paid before 1 September 2006), Plan 2 and Postgraduate after 30 years, Plan 4 after 30 years (or 65 if the first loan predates 1 August 2007), Plan 5 after 40 years.
+
+Key point the calculator is built around: the monthly repayment depends only on income, never on the balance or the interest rate. The interest rate only determines whether the loan is ever cleared, so voluntary overpayment is worthwhile only for borrowers who would repay in full.
+
+---
+
 ## UK Tax Rates 2027/28 (England, Wales, Northern Ireland)
 
 Announced at the Autumn Budget on 28 October 2026. Effective 6 April 2027.

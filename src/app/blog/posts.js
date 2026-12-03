@@ -4,6 +4,16 @@
 
 export const blogPosts = [
   {
+    slug: "student-loan-interest-rates",
+    title: "UK Student Loan Interest Rates 2026/27: Plan 1, 2, 4, 5 & Postgraduate",
+    description: "Plan 1 is 4.1% and Plan 2 runs from 4.1% to a capped 6%. Every current rate, how the March RPI figure sets them, what the interest rate cap is doing \u2014 and why the rate matters far less than it looks for most borrowers.",
+    date: "2026-12-03",
+    readTime: "10 min read",
+    category: "Student Loans",
+    featured: true,
+    priority: 0.8,
+  },
+  {
     slug: "end-of-leasehold-commonhold-bill",
     title: "The End of Leasehold: What the Commonhold Bill Means for Your Flat",
     description: "The Commonhold and Leasehold Reform Bill was introduced to Parliament on 19 November 2026. It bans new leasehold flats, caps ground rent at £250 and abolishes forfeiture — but existing leases are untouched, and the headline ban is still years away. The dates that actually matter for the 5 million leaseholders in England and Wales.",

@@ -123,8 +123,8 @@ export default function Plan1VsPlan2StudentLoan() {
                   </tr>
                   <tr className="border-b border-gray-100">
                     <td className="py-3 text-gray-900 font-medium">Interest rate</td>
-                    <td className="py-3 text-gray-700 text-right">Lower of RPI (3.2%) or Bank Rate + 1%</td>
-                    <td className="py-3 text-gray-700 text-right">RPI + up to 3% (max 6.2%) while studying; RPI to RPI+3% after, based on income</td>
+                    <td className="py-3 text-gray-700 text-right">Lower of RPI or Bank Rate + 1% (currently 4.1%)</td>
+                    <td className="py-3 text-gray-700 text-right">RPI + up to 3% while studying; RPI to RPI+3% after, based on income (currently capped at 6%)</td>
                   </tr>
                   <tr className="border-b border-gray-100">
                     <td className="py-3 text-gray-900 font-medium">Write-off</td>
@@ -209,7 +209,11 @@ export default function Plan1VsPlan2StudentLoan() {
               This is where the two plans differ most significantly. Plan 1 interest is capped and relatively low &mdash; it&apos;s the lower of RPI or the Bank of England base rate plus 1%, which keeps it manageable.
             </p>
             <p className="text-gray-700 mb-4 leading-relaxed">
-              Plan 2 interest is much higher. While you&apos;re studying, you pay RPI + 3%. After graduation, the rate scales with your income: if you earn below the threshold you pay RPI only, but at &pound;50,000 and above you&apos;re paying the maximum rate of RPI + 3%. This means Plan 2 balances grow significantly faster, especially for higher earners. You can review the{" "}
+              Plan 2 interest is much higher. While you&apos;re studying, you pay RPI + 3%. After graduation, the rate scales with your income: if you earn below the threshold you pay RPI only, rising to the maximum RPI + 3% once you earn &pound;52,885 or more. A cap is currently holding that maximum at 6%. Our{" "}
+              <Link href="/blog/student-loan-interest-rates" className="text-blue-600 hover:text-blue-800 underline font-semibold">guide to student loan interest rates</Link>{" "}
+              has the current figure for every plan, and the{" "}
+              <Link href="/student-loan-repayment" className="text-blue-600 hover:text-blue-800 underline font-semibold">repayment calculator</Link>{" "}
+              shows whether that interest will ever cost you anything. This means Plan 2 balances grow significantly faster, especially for higher earners. You can review the{" "}
               <a href="https://www.gov.uk/government/publications/student-loans-a-guide-to-terms-and-conditions" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 underline font-semibold">official terms and conditions</a>{" "}
               for full details on how interest is applied.
             </p>
@@ -219,7 +223,7 @@ export default function Plan1VsPlan2StudentLoan() {
                 <h3 className="font-semibold text-green-800 mb-3">Plan 1 Interest</h3>
                 <ul className="text-green-700 text-sm space-y-2">
                   <li>&bull; Capped at the lower of RPI or base rate + 1%</li>
-                  <li>&bull; Currently around 3.2%</li>
+                  <li>&bull; Currently 4.1%</li>
                   <li>&bull; Balance grows slowly</li>
                   <li>&bull; More likely to repay in full</li>
                 </ul>
@@ -227,7 +231,7 @@ export default function Plan1VsPlan2StudentLoan() {
               <div className="bg-amber-50 rounded-xl p-5 border border-amber-200">
                 <h3 className="font-semibold text-amber-800 mb-3">Plan 2 Interest</h3>
                 <ul className="text-amber-700 text-sm space-y-2">
-                  <li>&bull; RPI + up to 3% (currently up to 6.2%)</li>
+                  <li>&bull; RPI + up to 3% (currently capped at 6%)</li>
                   <li>&bull; Scales with income after graduation</li>
                   <li>&bull; Balance grows significantly faster</li>
                   <li>&bull; Most borrowers won&apos;t repay in full</li>
